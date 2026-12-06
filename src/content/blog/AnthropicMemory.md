@@ -72,7 +72,7 @@ https://continual-learning-bench.com/news/cl-bench-1-0/
 
 ---
 
-Dreaming的频率和范围很难控制可以
-- 让Dreaming尽可能集中在可能发生改动或者
-- 针对将来的任务集中调整
+- Dreaming的频率和范围很难控制可以
+    - 让Dreaming尽可能集中在可能发生改动或者
+    - 针对将来的任务集中调整
 - 搜索交互历史作为也是一个记忆的选择，其和记忆/wiki搭配某些场景更有效
